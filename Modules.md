@@ -1,0 +1,58 @@
+# General
+## Community
+### User
+* has multiple locations
+* maybe has one location where he/she currently resides
+
+
+### Message boards
+* Can be attached to another module
+
+### Groups
+* Belongs to a circle or not
+* Group members
+* message board for internal communication
+* maybe public
+
+### Messages
+* Direct messages
+* Group messages
+* Chat view to write directly with (online) friends
+
+### Feeds
+* A user gets a feed which consists of posts/updates/notifications/whatever of each module
+* Feed elements can be selected
+* Email notifications for individual feed elements?
+* A feed element can be more general, it "may" interest the user
+
+### Notification Area
+* Notifications can be generated of posts/whatever of each module
+* A notification should be directly targeted towards the user: Friend request, direct reply, etc.
+* Notifications may also generate mails? (if corresponding feed element didnt generate one)
+
+### Timetable
+* useable for events (people register to do XY) and betriebe (people fetch at time XY)
+
+### Events
+* has a location, date, attendants
+* Timetable: People do xy at time x
+* Can be published for specific circles/groups of people/... (central functionality)
+* is not directly bound to a circle
+* future: link to place sharing, organize stuff, etc.
+
+### Items
+* can be a food basket, a book, a whatever
+* can be permanent (location history for gift items, knowledge) -> needs a way to tell the story of this item
+* can be transient (food basket, smaller items) -> only need to communicate how and when to pick up
+* wall for updates (think about nice interface integration esp. for food baskets)
+
+
+# Circles
+## Foodsharing
+### Business
+* seems related to events: Have a team, have pickup-dates (timetable).
+* pick up masses
+* future: special page for business owners to see who comes to pick up and who is in the team
+
+
+
