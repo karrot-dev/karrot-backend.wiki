@@ -16,3 +16,8 @@
 * `sudo npm install -g json-server`
 * Run: `json-server json_test_data/food_baskets.json`
 * Access in Angular Controller: `$http.get('http://localhost:3000/db').then(function(response) {...});`
+
+## SASS
+* `sudo apt-get install ruby`
+* `sudo gem install sass`
+* Usage: `sass --scss frontend/assets/sass/main.sass frontend/assets/css/main.css`
