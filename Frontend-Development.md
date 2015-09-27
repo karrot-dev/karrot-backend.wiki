@@ -20,4 +20,4 @@
 ## SASS
 * `sudo apt-get install ruby`
 * `sudo gem install sass`
-* Usage: `sass --scss frontend/assets/sass/main.sass frontend/assets/css/main.css`
+* Usage: `sass --scss frontend/assets/sass/main.scss frontend/assets/css/main.css`
