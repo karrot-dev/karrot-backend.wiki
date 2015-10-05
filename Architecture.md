@@ -1,0 +1,8 @@
+- backend is a django application (https://github.com/yunity/yunity-core)
+  - fulltext/geo search is provided by elasticsearch
+  - database is postgresql
+  - sessions are (probably to be) stored in redis
+- websockets are handled by socket.io/nodejs server (https://github.com/yunity/yunity-sockets)
+- web frontend is AngularJS SPA (https://github.com/yunity/yunity-webapp)
+- mobile web frontend is AngularJS SPA (https://github.com/yunity/yunity-webapp-mobile)
+- shared AngularJS modules between the two apps are in https://github.com/yunity/yunity-webapp-common
