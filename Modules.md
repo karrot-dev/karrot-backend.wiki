@@ -13,10 +13,15 @@
 * the creator will be the only master admin of the group and can not leave the group without given the master admin role to another group member
 * master admin is the only one who can delete the group
 * master admin can give admin rights to group members
-* master admin can create new admin roles and give them certain rights:
-** (admin with only event creation right, only
-- - aslkdjflkajsfd
-- - alsa
+* master admin can create new admin roles, name these admin roles and give them certain rights from a table:
+* Right: create event
+* Right: create and edit crowdsourcing or share modul
+* Right: accept and invite members
+* Right: moderate (delete comments and posts)
+* Right: delete members
+* Right: rename group, change description, change picture, change category of group
+
+* group can have a category (still to decide which ones there will be)
 * Can belong to a community or not (if it belongs to community e.g. foodsharing than logo on top right of group picture)
 * Can be linked to a page (e.g. foodsharing local groups with foodsharing general page)
 * has Group members and one or more admins
