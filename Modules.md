@@ -11,31 +11,30 @@
 ### Groups
 * every person can create a group
 * the creator will be the only master admin of the group and can not leave the group without given the master admin role to another group member
+* have only one master admin
+* master admin can give his master admin role to another member
 * master admin is the only one who can delete the group
-* master admin can give admin rights to group members
+* master admin can request merge with another group. Master admin from the other group can accept and that and the two master admins have 
+* master admin can accept merge with another group
 
-# * master admin can create new admin roles, name these admin roles and give them certain rights from a table:
-* Right: create event
+* ** master admin can create new admin roles, name these admin roles and give them certain rights from a table:**
+* Right: create event, Milestone
 * Right: create and edit crowdsourcing or share modul
 * Right: accept and invite members
 * Right: moderate (delete comments and posts)
 * Right: delete members
-* Right: rename group, change description, change picture, change category of group
+* Right: rename group, change description, change picture, change category of group, keywords, define a region for the group (world (default), country, state, city, region, district or street)
+* already predefined: role "admin" with all rights except for deleting group
 
 * group can have a category (still to decide which ones there will be)
 * Can belong to a community or not (if it belongs to community e.g. foodsharing than logo on top right of group picture)
-* Can be linked to a page (e.g. foodsharing local groups with foodsharing general page)
-* has Group members and one or more admins
 * message board (news feed) for internal communication
-* can be public (anyone can join), public (anyone can request to join), private (invite only by admin or members)
-* admins of group can start crowdsourcing (need) or share module (give)
-* Admins can has a description
-* Admins of group can create an Event, Milestone 
+* can be public (anyone can join and see allready everything without being a member), public (anyone can request to join, but only members see content except for description, header photo, name of group, crowdsourcing & share modul depening on settings), private (nobody sees the group, not searchable - invite only by admin or members)
+* admins of group can start crowdsourcing (need) or share module (give) and define if visible only for members or everyone
+
 * members can post a text, picture, duudle or question 
 * members can share the group on their profile or another page/profile if group is not invite only
-* members can chose what kind of notification they want from the group (only admin post, all post, connected people posts
-* admins can define keywords for group (e.g. vegan, foodsaving, heavy-metal etc.)
-* admins can define a region for the group (world (default), country, state, city, region, district or street)
+* members can chose what kind of notification they want from the group (only admins post, all post, connected people posts
 
 ### Messages
 * Direct messages
@@ -76,4 +75,3 @@
 * seems related to events: Have a team, have pickup-dates (timetable).
 * pick up masses
 * future: special page for business owners to see who comes to pick up and who is in the team
-
