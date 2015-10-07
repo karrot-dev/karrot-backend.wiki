@@ -13,7 +13,8 @@
 * the creator will be the only master admin of the group and can not leave the group without given the master admin role to another group member
 * master admin is the only one who can delete the group
 * master admin can give admin rights to group members
-* master admin can create new admin roles, name these admin roles and give them certain rights from a table:
+
+# * master admin can create new admin roles, name these admin roles and give them certain rights from a table:
 * Right: create event
 * Right: create and edit crowdsourcing or share modul
 * Right: accept and invite members
