@@ -9,17 +9,26 @@
 * Can be attached to another module
 
 ### Groups
-* Belongs to a circle or not (if it belongs to circle e.g. foodsharing than logo on top right of group picture)
+* every person can create a group
+* the creator will be the only master admin of the group and can not leave the group without given the master admin role to another group member
+* master admin is the only one who can delete the group
+* master admin can give admin rights to group members
+* master admin can create new admin roles (admin with only event creation right, only
+- aslkdjflkajsfd
+-   
+* Can belong to a community or not (if it belongs to community e.g. foodsharing than logo on top right of group picture)
 * Can be linked to a page (e.g. foodsharing local groups with foodsharing general page)
 * has Group members and one or more admins
 * message board (news feed) for internal communication
 * can be public (anyone can join), public (anyone can request to join), private (invite only by admin or members)
 * admins of group can start crowdsourcing (need) or share module (give)
-* has a description
+* Admins can has a description
 * Admins of group can create an Event, Milestone 
-* members can post a text, picture or question 
-* members can share the group if group is not invite only
-
+* members can post a text, picture, duudle or question 
+* members can share the group on their profile or another page/profile if group is not invite only
+* members can chose what kind of notification they want from the group (only admin post, all post, connected people posts
+* admins can define keywords for group (e.g. vegan, foodsaving, heavy-metal etc.)
+* admins can define a region for the group (world (default), country, state, city, region, district or street)
 
 ### Messages
 * Direct messages
@@ -60,6 +69,4 @@
 * seems related to events: Have a team, have pickup-dates (timetable).
 * pick up masses
 * future: special page for business owners to see who comes to pick up and who is in the team
-
-
 
