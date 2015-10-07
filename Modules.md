@@ -9,10 +9,17 @@
 * Can be attached to another module
 
 ### Groups
-* Belongs to a circle or not
-* Group members
-* message board for internal communication
-* maybe public
+* Belongs to a circle or not (if it belongs to circle e.g. foodsharing than logo on top right of group picture)
+* Can be linked to a page (e.g. foodsharing local groups with foodsharing general page)
+* has Group members and one or more admins
+* message board (news feed) for internal communication
+* can be public (anyone can join), public (anyone can request to join), private (invite only by admin or members)
+* admins of group can start crowdsourcing (need) or share module (give)
+* has a description
+* Admins of group can create an Event, Milestone 
+* members can post a text, picture or question 
+* members can share the group if group is not invite only
+
 
 ### Messages
 * Direct messages
