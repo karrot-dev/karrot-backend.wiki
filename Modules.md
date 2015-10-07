@@ -17,13 +17,13 @@
 * master admin can request merge with another group. Master admin from the other group can accept and that and the two master admins have 
 * master admin can accept merge with another group
 
-* ** master admin can create new admin roles, name these admin roles and give them certain rights from a table:**
-* Right: create event, Milestone
-* Right: create and edit crowdsourcing or share modul
-* Right: accept and invite members
-* Right: moderate (delete comments and posts)
-* Right: delete members
-* Right: rename group, change description, change picture, change category of group, keywords, define a region for the group (world (default), country, state, city, region, district or street)
+* master admin can create new admin roles, name these admin roles and give them certain rights from a table:
+  * Right: create event, Milestone
+  * Right: create and edit crowdsourcing or share modul
+  * Right: accept and invite members
+  * Right: moderate (delete comments and posts)
+  * Right: delete members
+  * Right: rename group, change description, change picture, change category of group, keywords, define a region for the group (world (default), country, state, city, region, district or street)
 * already predefined: role "admin" with all rights except for deleting group
 
 * group can have a category (still to decide which ones there will be)
