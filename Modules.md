@@ -15,7 +15,7 @@
 * master admin can give admin rights to group members
 * master admin can create new admin roles (admin with only event creation right, only
 - aslkdjflkajsfd
--   
+- alsa
 * Can belong to a community or not (if it belongs to community e.g. foodsharing than logo on top right of group picture)
 * Can be linked to a page (e.g. foodsharing local groups with foodsharing general page)
 * has Group members and one or more admins
