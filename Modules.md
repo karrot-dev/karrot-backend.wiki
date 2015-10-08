@@ -2,18 +2,18 @@
 ## Community
 * **a community consists of one page and can have multiple groups and pages**
 * **a community has always one top-level page or group**
-* **a community consists of at least one group or page and at least one other group/page/store/event, so at least one connection. I can create a community by turning a page/group into a community and then adding another group/page/store/event to it**
+* **a community consists of at least one group or page and at least one other group/page/store/event, so at least one connection. admins can create a community by turning a page/group into a community and then adding another group/page/store/event to it**
 * **in a community there is always a clear hierarchical structure which can be defined by the admins of the top-level page or group**
   * the admins of the community can edit that hierarchical tree structure in the same way that its possible to edit a folder structure on the PC (groups/pages would be folders, stores/events would be files, reorganize the structure by drag and drop)
 * a community has a consistency because of a logo/image on the top right of the cover foto in every group/page/store/event
 * **a community top-level group consists of all members of all sub-groups, a group with sub-groups has always all the members of the sub-groups in it**
 
 * **a community top-level page can show:**
-  * number of groups within the community
-  * names of groups within the community
-  * a map with all existing pages, groups and events from all groups or pages from the community
-  * number of all existing cooperation's with stores
-  * number of all activities (e.g. events, pickups of food or other goods)
+  * **number of groups within the community**
+  * **names of groups within the community**
+  * **a map with all existing pages, groups and events from all groups or pages from the community**
+  * **number of all existing cooperation's with stores**
+  * **number of all activities (e.g. events, pickups of food or other goods)**
   * amount of C02 emssions saved in all sub-groups
 
 * a community top-level page shows like normal pages:
@@ -29,6 +29,21 @@
     * etc.
   * Organization or Institution
   * Company (chain)
+
+
+
+
+### Community:
+* **the community admin can give admin rights to members of the community or take admin rights**
+* **community admins can remove admins/members of all groups/pages/stores/events of the community**
+* **community admin can make settings on how new members can join:** 
+  * members can join without confirmation or anything
+* community admins can make rules/settings for the whole community:
+  * every community admin can choose the level of trust which is needed to be part of the community
+  * every community admin can choose the visibility of trust elements which are shown to everyone in the community
+  * every community admin can activate the **_report module_** and choose where the reports go (centralized to community admins or decentralized to admins of the sub-groups/stores)
+
+
 
 *Community user story: I am an existing organisation and I want to integrate my communication and coordination on yunity*
 
@@ -57,6 +72,11 @@
 
 ## Items
 * set free, set free with return, currently patron
+
+## Store
+
+* store managers can request to join an existing community
+* store managers can receive requests to join an existing community, can make setting to not receive these requests
 
 ### User
 * **everyone can create a user profile (with name, email and password)**
@@ -98,17 +118,6 @@
 
 
 
-### Community:
-* **a community can be created by the admin of a page**
-* **the community admin can give admin rights to members of the community**
-* **community admin can make settings on how new members can join:** 
-  * members can join without confirmation or anything
-* every commun
-* every community admin can chose the level of trust which is need to be part of the community
-* every community admin can chose the visibility of trust elements which are shown to everyone in the community
-* 
-
-
 
 
 ### Message boards
@@ -122,6 +131,8 @@
 * master admin is the only one who can delete the group
 * master admin can request merge with another group. Master admin from the other group can accept and that and the two master admins have 
 * master admin can accept merge with another group
+* admins can receive requests to join an existing community, I can make a setting that I don't want these requests
+* admins can start communities from the existing group (see communities)
 
 * master admin can create new admin roles, name these admin roles and give them certain rights from a table:
   * Right: create event, Milestone
