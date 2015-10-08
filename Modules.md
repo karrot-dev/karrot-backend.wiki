@@ -1,12 +1,14 @@
 # General
 ## Community
-* a community can has one page and a group or multiple groups and pages
-* a community has always one top-level page or group
-* in a community there is always a clear hierarchical structure which can be defined by the admins of the top-level page or group
-* a community has a contingency because of a logo/image on the top right of the cover foto in every group/page/store/event
-* a community top-level group consists of all members of all sub-groups
+* **a community consists of one page and can have multiple groups and pages**
+* **a community has always one top-level page or group**
+* **a community consists of at least one group or page and at least one other group/page/store/event, so at least one connection. I can create a community by turning a page/group into a community and then adding another group/page/store/event to it**
+* **in a community there is always a clear hierarchical structure which can be defined by the admins of the top-level page or group**
+  * the admins of the community can edit that hierarchical tree structure in the same way that its possible to edit a folder structure on the PC (groups/pages would be folders, stores/events would be files, reorganize the structure by drag and drop)
+* a community has a consistency because of a logo/image on the top right of the cover foto in every group/page/store/event
+* **a community top-level group consists of all members of all sub-groups, a group with sub-groups has always all the members of the sub-groups in it**
 
-* a community top-level page can show:
+* **a community top-level page can show:**
   * number of groups within the community
   * names of groups within the community
   * a map with all existing pages, groups and events from all groups or pages from the community
@@ -21,21 +23,20 @@
  * Name of the Page (Community)
  * Type of Page (community)
   * Cause or Community
-   * food saving
-   * book saving
-   * furniture saving
-   * etc.
+    * food saving
+    * book saving
+    * furniture saving
+    * etc.
   * Organization or Institution
   * Company (chain)
-
 
 *Community user story: I am an existing organisation and I want to integrate my communication and coordination on yunity*
 
 * 1) I create a main page or group
 * 2) I create sub-groups or sub-pages
 * 3) I create sub-group and sub-pages to the existing sub-groups or sub-pages
-* 4) I can reorganize and create more sub-groups and sub-pages in a folder view like "windows explorer"
-* 5) I accept or invite members for the sub-groups and choose admin for the pages and groups
+* 4) I can reorganize and create more sub-groups and sub-pages in a folder view like "windows explorer" or linux file manager
+* 5) I accept or invite members for the sub-groups and choose admins for the pages and groups
 
 *Community user story: I am the organizer of a small foodsaving store existing organisation and I want to integrate my communication and coordination on yunity*
 
