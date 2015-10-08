@@ -10,6 +10,9 @@
 ## Share
 * later 
 
+## Items
+* set free, set free with return, currently patron
+
 ### User
 * **everyone can create a user profile (with name, email and password)**
 * **has one main geo location (changeable)**
@@ -27,7 +30,7 @@
   * *create and edit crowdsourcing or share module
 * if a user is on a user profile and is not connected to the user, they see the connection they have to the user through common user (connections), pages, groups, communities
 
-* ** trust module in profiles**
+* **trust module in profiles**
   * vouches & comments: vouch icon and number of vouches, klick -> popup with all the vouches and comments
   * feedback with 1-5 stars & comment: 5 stars where the average star number is shown, klick -> popup with all the feedbacks with stars and comments
   * gives [icon], receives [icon] by user which are completed (number of activities for each)
@@ -40,7 +43,15 @@
   * recent activities: github-like calendar statistics with the activities of the last year
   * reports [icon]: just visible for community admins
 
-*resources library  
+* below the cover picture of the profile there is a menu bar with dynamic order according to activity and content:
+  * news (this is the startpage, is always first)
+  * foto (pictures of the user or where the user is tagged in)
+  * resources -> new site:
+    * all items shown in category of symbols ☯ 8  📖 2  🔨 1 
+extended view of all skills and resources I am currently patron of, all items which I set free, all item which I am willing to borrow or I am currently borrowing)
+    * 
+  * events (list of attending, upcoming events and attended events)
+
 
 
 ### Community:
