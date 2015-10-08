@@ -1,5 +1,10 @@
 # General
 ## Community
+* a community can has one page and a group or multitle groups and pages
+* a community has always one top-level page or group
+* in a community there is always a clear hierarchical structure which can be defined by the top-level page or group
+* 
+
 
 ## Posting on walls:
 * later ...
