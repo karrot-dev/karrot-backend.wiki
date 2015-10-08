@@ -15,17 +15,33 @@
   * amount of C02 emssions saved in all sub-groups
 
 * a community top-level page shows like normal pages:
- ---- still to do ----
+ * number of followers
+ * past, current and upcoming events
+ * Website URL:
+ * Name of the Page (Community)
+ * Type of Page (community)
+  * Cause or Community
+   * food saving
+   * book saving
+   * furniture saving
+   * etc.
+  * Organization or Institution
+  * Company (chain)
 
-# Community user story: I am an existing organisation and I want to integrate my communication and coordination on yunity
 
-1) I create a main page or group
-2) I create sub-groups or sub-pages
-3) I create sub-group and sub-pages to the existing sub-groups or sub-pages
-4) I can reorganize and create more sub-groups and sub-pages in a folder view like "windows explorer"
-5) I accept or invite members for the sub-groups and choose admin for the pages and groups
+*Community user story: I am an existing organisation and I want to integrate my communication and coordination on yunity*
 
-# Community user story: I am the organizer of a small foodsharing store existing organisation and I want to integrate my communication and coordination on yunity
+* 1) I create a main page or group
+* 2) I create sub-groups or sub-pages
+* 3) I create sub-group and sub-pages to the existing sub-groups or sub-pages
+* 4) I can reorganize and create more sub-groups and sub-pages in a folder view like "windows explorer"
+* 5) I accept or invite members for the sub-groups and choose admin for the pages and groups
+
+*Community user story: I am the organizer of a small foodsaving store existing organisation and I want to integrate my communication and coordination on yunity*
+
+* 1) I create a group or a page which is related to two stores where I am the admin of, result: a community is born
+* 2) I accept an existing store which requested to merge with my community which than will be run under the community logo and can be managed by the top-level page
+* 3) I decide I want to merge with another community which is also doing foodsaving, I contact the top-level page of this community and talk about details of who will be in the future the admin of the top-level admin ones both communities are merged or if everything stays the same, just the smaller community will become part of the bigger community and has to share the power to all pages above them.
 
 
 
