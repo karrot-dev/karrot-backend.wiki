@@ -1,9 +1,32 @@
 # General
 ## Community
-* a community can has one page and a group or multitle groups and pages
+* a community can has one page and a group or multiple groups and pages
 * a community has always one top-level page or group
-* in a community there is always a clear hierarchical structure which can be defined by the top-level page or group
-* 
+* in a community there is always a clear hierarchical structure which can be defined by the admins of the top-level page or group
+* a community has a contingency because of a logo/image on the top right of the cover foto in every group/page/store/event
+* a community top-level group consists of all members of all sub-groups
+
+* a community top-level page can show:
+  * number of groups within the community
+  * names of groups within the community
+  * a map with all existing pages, groups and events from all groups or pages from the community
+  * number of all existing cooperation's with stores
+  * number of all activities (e.g. events, pickups of food or other goods)
+  * amount of C02 emssions saved in all sub-groups
+
+* a community top-level page shows like normal pages:
+ ---- still to do ----
+
+# Community user story: I am an existing organisation and I want to integrate my communication and coordination on yunity
+
+1) I create a main page or group
+2) I create sub-groups or sub-pages
+3) I create sub-group and sub-pages to the existing sub-groups or sub-pages
+4) I can reorganize and create more sub-groups and sub-pages in a folder view like "windows explorer"
+5) I accept or invite members for the sub-groups and choose admin for the pages and groups
+
+# Community user story: I am the organizer of a small foodsharing store existing organisation and I want to integrate my communication and coordination on yunity
+
 
 
 ## Posting on walls:
