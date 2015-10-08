@@ -38,7 +38,7 @@ Message Board / messages | has/owns      |           | I guess this is a `Wall`?
 Name           | Notes
 ---------------|-------------------------------------------------------------------------------------------------------------
 public         | anyone can join and see allready everything without being a member
-?              | anyone can request to join, but only members see content except for description, header photo, name of group, crowdsourcing & share modul depening on settings
+closed         | anyone can request to join, but only members see content except for description, header photo, name of group, crowdsourcing & share modul depening on settings
 private        | nobody sees the group, not searchable - invite only by admin or members
 
 # Roles
