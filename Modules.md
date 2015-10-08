@@ -14,7 +14,7 @@
 * **everyone can create a user profile (with name, email and password)**
 * **has one main geo location (changeable)**
 * can add multiple other locations
-* ** can choose a profile picture**
+* **can choose a profile picture**
 * can choose a cover picture
 * **every user can connect to another user on the profile**
   * if the other user accepts the connection, than they are connected, if not just follower
@@ -30,6 +30,11 @@
 
 
 ### Community:
+* **a community can be created by the admin of a page**
+* **the community admin can give admin rights to members of the community**
+* **community admin can make settings on how new members can join:** 
+  * members can join without confirmation or anything
+* every commun
 * every community admin can chose the level of trust which is need to be part of the community
 * every community admin can chose the visibility of trust elements which are shown to everyone in the community
 * 
@@ -41,7 +46,7 @@
 * Can be attached to another module
 
 ### Groups
-* ** every person can create a group**
+* **every person can create a group**
 * **the creator will be the only master admin of the group and can not leave the group without given the master admin role to another group member**
 * have only one master admin
 * master admin can give his master admin role to another member
