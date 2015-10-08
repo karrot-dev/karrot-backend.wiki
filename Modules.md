@@ -19,9 +19,9 @@
 * **every user can connect to another user on the profile**
   * if the other user accepts the connection, than they are connected, if not just follower
 * **privacy settings of user profile**
-  * user can choose visibility of connections, pictures, news feed, crowdsourcing & share module, trust elements, personal description, attend and upcoming events, 
+  * user can choose visibility of connections, pictures, news feed, crowdsourcing & share module, trust elements, personal description, curently attending past and upcoming events, groups and communities I am member of
   * to be visible for: public, yunity users, my communities, to connected users, to 2nd level connections, to 3rd level connections
-* **every user can post on his wall:**
+* **every user can post post to wall if allowed by user:**
   * **text, picture**
   * duudle, question or systemic con-sensation
   * *create and edit crowdsourcing or share module
@@ -39,6 +39,8 @@
   * connections [icon]: number of connections
   * recent activities: github-like calendar statistics with the activities of the last year
   * reports [icon]: just visible for community admins
+
+*resources library  
 
 
 ### Community:
