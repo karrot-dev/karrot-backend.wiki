@@ -2,7 +2,7 @@ A group is...
 
 # Examples
 
-...
+This would show a list of types of things that might be a group.
 
 # Top level features
 
