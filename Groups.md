@@ -39,7 +39,7 @@ private        | nobody sees the group, not searchable - invite only by admin or
 
 # Roles
 
-There are 3 default roles. More would be creatable by the ``.
+There are 3 default roles. The `master admin` would be able to define new custom roles just for that group, selecting from the list of actions.
 
 Name               | Notes
 -------------------|------------------------------------------------
