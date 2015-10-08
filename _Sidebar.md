@@ -1,3 +1,3 @@
-## Types of things:
+## Definitions
 
 * [[Group|Group]]
