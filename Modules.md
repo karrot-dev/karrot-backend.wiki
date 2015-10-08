@@ -47,9 +47,8 @@
   * news (this is the startpage, is always first)
   * foto (pictures of the user or where the user is tagged in)
   * resources -> new site:
-    * all items shown in category of symbols ☯ 8  📖 2  🔨 1 
-extended view of all skills and resources I am currently patron of, all items which I set free, all item which I am willing to borrow or I am currently borrowing)
-    * 
+    * all items shown in category of symbols ☯ 8 | 📖 2 | 🔨 1 | 👚 5 
+      * extended view of all skills and resources I am currently patron of, all items which I set free, all item which I am willing to borrow or I am currently borrowing)
   * events (list of attending, upcoming events and attended events)
 
 
