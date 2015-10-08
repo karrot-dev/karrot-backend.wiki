@@ -1,16 +1,48 @@
 # General
 ## Community
+
+## Posting on walls:
+* later ...
+
+## Crowdsourcing
+* later
+
+## Share
+* later 
+
 ### User
-* has multiple locations
-* maybe has one location where he/she currently resides
+* **everyone can create a user profile (with name, email and password)**
+* **has one main geo location (changeable)**
+* can add multiple other locations
+* ** can choose a profile picture**
+* can choose a cover picture
+* **every user can connect to another user on the profile**
+  * if the other user accepts the connection, than they are connected, if not just follower
+* **privacy settings of user profile**
+  * user can choose visibility of connections, pictures, news feed, crowdsourcing & share module, trust elements, personal description, attend and upcoming events, 
+  * to be visible for: public, yunity users, my communities, to connected users, to 2nd level connections, to 3rd level connections
+* **every user can post on his wall:**
+  * **text, picture**
+  * duudle, question or systemic con-sensation
+  * *create and edit crowdsourcing or share module
+
+
+
+
+### Community:
+* every community admin can chose the level of trust which is need to be part of the community
+* every community admin can chose the visibility of trust elements which are shown to everyone in the community
+* 
+
+
 
 
 ### Message boards
 * Can be attached to another module
 
 ### Groups
-* every person can create a group
-* the creator will be the only master admin of the group and can not leave the group without given the master admin role to another group member
+* ** every person can create a group**
+* **the creator will be the only master admin of the group and can not leave the group without given the master admin role to another group member**
 * have only one master admin
 * master admin can give his master admin role to another member
 * master admin is the only one who can delete the group
@@ -19,7 +51,7 @@
 
 * master admin can create new admin roles, name these admin roles and give them certain rights from a table:
   * Right: create event, Milestone
-  * Right: create and edit crowdsourcing or share modul
+  * Right: create and edit crowdsourcing or share module
   * Right: accept and invite members
   * Right: moderate (delete comments and posts)
   * Right: delete members
@@ -27,12 +59,13 @@
 * already predefined: role "admin" with all rights except for deleting group
 
 * group can have a category (still to decide which ones there will be)
-* Can belong to a community or not (if it belongs to community e.g. foodsharing than logo on top right of group picture)
-* message board (news feed) for internal communication
-* can be public (anyone can join and see allready everything without being a member), public (anyone can request to join, but only members see content except for description, header photo, name of group, crowdsourcing & share modul depening on settings), private (nobody sees the group, not searchable - invite only by admin or members)
-* admins of group can start crowdsourcing (need) or share module (give) and define if visible only for members or everyone
+* **Can belong to a community or not (if it belongs to community e.g. foodsharing than logo on top right of group picture)**
+* **message board (news feed) for internal communication**
+* **can be public (anyone can join and see allready everything without being a member), public (anyone can request to join, but only members see content except for description, header photo, name of group, crowdsourcing & share modul depening on settings), private (nobody sees the group, not searchable - invite only by admin or members)**
+* **admins of group can start crowdsourcing (need) or share module (give) and define if visible only for members or everyone**
 
-* members can post a text, picture, duudle or question 
+* **members can post a text, picture**
+* members can post a duudle, question or systemic consensation
 * members can share the group on their profile or another page/profile if group is not invite only
 * members can chose what kind of notification they want from the group (only admins post, all post, connected people posts
 
