@@ -84,6 +84,10 @@ connect peoples posts   |
 
 In the future some rules around group merging will allow two groups to merge.
 
+# DB Model
+
+How it is stored in the db...
+
 # Questions
 
 - what does this mean: "admins of group can start crowdsourcing (need) or share module (give) and define if visible only for members or everyone"
