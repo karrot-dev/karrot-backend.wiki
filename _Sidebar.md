@@ -1,6 +1,6 @@
 ## Definitions
 
-[[What is this?|what]]
+[[What are these?|what]]
 
 * [[Group]]
 * [[Community]]
