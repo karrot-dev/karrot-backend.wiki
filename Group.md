@@ -26,11 +26,11 @@ visibility (?)      |                | _see below_
 
 # Relations
 
-Can belong to a `Community`.
+Can belong to a [[Community]] (?).
 
 Related Thing            | Relation type | Optional? | Notes
 -------------------------|---------------|-----------|-----------------------------------------------------------
-Community                | belongs to    | optional  | (Community is not defined here yet I think?) Would have logo of community on the page for it
+[[Community]]            | belongs to    | optional  | Would have logo of community on the page for it
 Message Board / messages | has/owns      |           | I guess this is a `Wall`?
 
 # Visibility
