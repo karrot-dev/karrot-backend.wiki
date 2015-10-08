@@ -33,7 +33,7 @@ Related Thing            | Relation type | Optional? | Notes
 Community                | belongs to    | optional  | (Community is not defined here yet I think?) Would have logo of community on the page for it
 Message Board / messages | has/owns      |           | I guess this is a `Wall`?
 
-# Visiblity
+# Visibility
 
 Name           | Notes
 ---------------|-------------------------------------------------------------------------------------------------------------
