@@ -1,6 +1,6 @@
 A group is...
 
-# Examples of things that would be a group
+# Examples
 
 ...
 
