@@ -1,5 +1,19 @@
 # General
 ## Community
+*Community user story 1: I am an existing organisation and I want to integrate my communication and coordination on yunity*
+
+* 1) I create a main page or group
+* 2) I create sub-groups or sub-pages
+* 3) I create sub-group and sub-pages to the existing sub-groups or sub-pages
+* 4) I can reorganize and create more sub-groups and sub-pages in a folder view like "windows explorer" or linux file manager
+* 5) I accept or invite members for the sub-groups and choose admins for the pages and groups
+
+*Community user story 2: I am the organizer of a small foodsaving store existing organisation and I want to integrate my communication and coordination on yunity*
+
+* 1) I create a group or a page which is related to two stores where I am the admin of, result: a community is born
+* 2) I accept an existing store which requested to merge with my community which than will be run under the community logo and can be managed by the top-level page
+* 3) I decide I want to merge with another community which is also doing foodsaving, I contact the top-level page of this community and talk about details of who will be in the future the admin of the top-level admin ones both communities are merged or if everything stays the same, just the smaller community will become part of the bigger community and has to share the power to all pages above them.
+
 * **a community consists of one page and can have multiple groups and pages**
 * **a community has always one top-level page or group**
 * **a community consists of at least one group or page and at least one other group/page/store/event, so at least one connection. admins can create a community by turning a page/group into a community and then adding another group/page/store/event to it**
@@ -7,6 +21,15 @@
   * the admins of the community can edit that hierarchical tree structure in the same way that its possible to edit a folder structure on the PC (groups/pages would be folders, stores/events would be files, reorganize the structure by drag and drop)
 * a community has a consistency because of a logo/image on the top right of the cover foto in every group/page/store/event
 * **a community top-level group consists of all members of all sub-groups, a group with sub-groups has always all the members of the sub-groups in it**
+
+* **the community admin can give admin rights to members of the community or take admin rights**
+* **community admins can remove admins/members of all groups/pages/stores/events of the community**
+* **community admin can make settings on how new members can join:** 
+  * members can join without confirmation or anything
+* community admins can make rules/settings for the whole community:
+  * every community admin can choose the level of trust which is needed to be part of the community
+  * every community admin can choose the visibility of trust elements which are shown to everyone in the community
+  * every community admin can activate the **_report module_** and choose where the reports go (centralized to community admins or decentralized to admins of the sub-groups/stores)
 
 * **a community top-level page can show:**
   * **number of groups within the community**
@@ -29,35 +52,6 @@
     * etc.
   * Organization or Institution
   * Company (chain)
-
-
-
-
-### Community:
-* **the community admin can give admin rights to members of the community or take admin rights**
-* **community admins can remove admins/members of all groups/pages/stores/events of the community**
-* **community admin can make settings on how new members can join:** 
-  * members can join without confirmation or anything
-* community admins can make rules/settings for the whole community:
-  * every community admin can choose the level of trust which is needed to be part of the community
-  * every community admin can choose the visibility of trust elements which are shown to everyone in the community
-  * every community admin can activate the **_report module_** and choose where the reports go (centralized to community admins or decentralized to admins of the sub-groups/stores)
-
-
-
-*Community user story: I am an existing organisation and I want to integrate my communication and coordination on yunity*
-
-* 1) I create a main page or group
-* 2) I create sub-groups or sub-pages
-* 3) I create sub-group and sub-pages to the existing sub-groups or sub-pages
-* 4) I can reorganize and create more sub-groups and sub-pages in a folder view like "windows explorer" or linux file manager
-* 5) I accept or invite members for the sub-groups and choose admins for the pages and groups
-
-*Community user story: I am the organizer of a small foodsaving store existing organisation and I want to integrate my communication and coordination on yunity*
-
-* 1) I create a group or a page which is related to two stores where I am the admin of, result: a community is born
-* 2) I accept an existing store which requested to merge with my community which than will be run under the community logo and can be managed by the top-level page
-* 3) I decide I want to merge with another community which is also doing foodsaving, I contact the top-level page of this community and talk about details of who will be in the future the admin of the top-level admin ones both communities are merged or if everything stays the same, just the smaller community will become part of the bigger community and has to share the power to all pages above them.
 
 
 
