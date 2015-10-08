@@ -25,8 +25,20 @@
   * **text, picture**
   * duudle, question or systemic con-sensation
   * *create and edit crowdsourcing or share module
+* if a user is on a user profile and is not connected to the user, they see the connection they have to the user through common user (connections), pages, groups, communities
 
-
+* ** trust module in profiles**
+  * vouches & comments: vouch icon and number of vouches, klick -> popup with all the vouches and comments
+  * feedback with 1-5 stars & comment: 5 stars where the average star number is shown, klick -> popup with all the feedbacks with stars and comments
+  * gives [icon], receives [icon] by user which are completed (number of activities for each)
+  * offers [icon] and requests [icon] by user still open (number of activities for each)
+  * reliability rate [icon]: is calculated with (gives + receives where the other user confirmed that the promised crowdsourcing/share module action has been completed, pick-ups with no reports)/(all the promised gives + receives + pick-ups) = % rate. Rate is shown next to icon
+  * identity check (no comment):
+    * legal document check [icon]: users can confirm that they saw a legal document
+    * met in person [icon]: users can confirm that they met this person and its the person of the profile page
+  * connections [icon]: number of connections
+  * recent activities: github-like calendar statistics with the activities of the last year
+  * reports [icon]: just visible for community admins
 
 
 ### Community:
