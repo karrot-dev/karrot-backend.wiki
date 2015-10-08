@@ -1,5 +1,9 @@
 A group is...
 
+# Examples of things that would be a group
+
+...
+
 # Top level features
 
 * crowdsourcing (?)
