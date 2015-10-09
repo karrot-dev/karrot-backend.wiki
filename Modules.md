@@ -73,7 +73,7 @@
 ## Share
 * later 
 
-## Report 
+## Report Module
 * **report can be made:**
   * **with link in trust module on user profile**
     * 
@@ -88,16 +88,26 @@
 * form to make a report
 * choose if report concerns community (will go then to a community admin) (e.g. didn't come to a pick-up) (just if user is part of one or more communities) or concerns/will go to yunity report administration team (e.g. posted child porn)
 
+* Manage Report Page (visible in Page/Group)
+  * Overview: "new reports (amount)", "reports in process (amount)", "done (amount)"
+  * Message Overview: "x new messages" -> klick -> rollout list with names of people that sent messages -> klick on name -> get to report page of community member
   * ranking of community members with highest amount of reports 
-        * by clicking on a community member -> go to report page of member (see below)
-      * list of reports (reports marked as "new" first, then reports marked as "in process", then reports marked as "done"). Several columns: "report to", "report from", "report category", first words of "description", "date/time", "district/city/region"
-        * by clicking on a community member -> go to report page of member (see below)
+    * by clicking on a community member -> go to report page of member (see below)
+  * list of reports (reports marked as "new" first, then reports marked as "in process", then reports marked as "done"). Several columns: "report to", "report from", "report category", first words of "description", "date/time", "district/city/region"
+    * by clicking on a community member -> go to report page of member (see below)
       
-* **report page of community member:**
-        * wall: all reports, text posts (notes from responsible admins), messages/mails that were sent to reported members by responsible admins and yellow/red cards that were given to reported person are shown as posts in chronological order with the possibility to comment
-        * Wall posting box: text, question, duudle, picture, yellow card (suspension for a certain amount of time), red card (expulsion from community and banned from requesting to enter this community)
-          * button to contact the reported person (private message from group)
-          * button to request next level admins to help solving a report (higher group/page in community or yunity report admin team if highest group/page in community)
+* **report page of community member:** 
+  * wall: all reports, text posts (notes from responsible admins), messages that were sent to reported members by responsible admins and yellow/red cards that were given to reported person are shown as posts in chronological order with the possibility to comment
+    * wall filter bar (over wall): show all, reports, texts, messages (sent and received), yellow/red cards
+    * write new message to reported person, reporting person, other (enter name) -> popup for writing message, give yellow card (suspension for a certain amount of time), give red card (expulsion from community and banned from requesting to enter this community)
+    * Wall posting box: text, question, duudle, picture
+    * how a report looks like in the wall: 
+      * name and profile picture of person that wrote report
+      * date/time, category of report, store (if so)
+      * first two lines of report text and "see more"
+      * status (new, in process, done)
+      * button to contact the reported person (private message from group)
+      * button to request next level admins to help solving a report (higher group/page in community or yunity report admin team if highest group/page in community)
  
     * **choose where the reports go (centralized to community admins or decentralized to admins of the sub-groups/stores),**
 
