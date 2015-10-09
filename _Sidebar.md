@@ -12,3 +12,5 @@ Main types:
 Other things (maybe part of other types):
 
 * [[Wall]]
+* [[Crowdsourcing]]
+* [[Sharing]]
