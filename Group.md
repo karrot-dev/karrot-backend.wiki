@@ -4,13 +4,17 @@ A group is...
 
 This would show a list of types of things that might be a group.
 
-# Top level features
+* example
+* example 2
+* example 3
 
-* crowdsourcing (?)
-* share (?)
-* message board / news feed / wall
+# Top level features/modules
+
+* [[Crowdsourcing]]
+* [[Sharing]]
+* [[Wall]]
+* [[Milestone]]
 * events (?)
-* milestones (?)
 
 # Data/metadata fields
 
