@@ -30,19 +30,7 @@
   * **"general settings" (name, logo, address, category, keywords, public/),** 
   * **edit the "community structure" (folder view),** 
   * "merging" - a section for merging with other groups/pages/communities, 
-  * **"manage reports"** (also seen by non-admins, if they have the right to manage reports)
-    * **see and deal with reports,**
-      * ranking of community members with highest amount of reports 
-        * by clicking on a community member -> go to report page of member (see below)
-      * list of reports (reports marked as "new" first, then reports marked as "in process", then reports marked as "done"). Several columns: "report to", "report from", "report category", first words of "description", "date/time", "district/city/region"
-        * by clicking on a community member -> go to report page of member (see below)
-      * **report page of community member:**
-        * wall view: all reports, text posts (notes from responsible admins), messages/mails that were sent to reported members by responsible admins and yellow/red cards that were given to reported person are shown as posts in chronological order with the possibility to comment
-        * posting box: ##############################
-          * button to request next level admins to help solving a report (higher group/page in community or yunity report admin team if highest group/page in community)
- 
-    * **choose where the reports go (centralized to community admins or decentralized to admins of the sub-groups/stores),**
-    * ****
+  * **"manage reports"** -> report module (also seen by non-admins, if they have the right to manage reports)
   * **"manage members" (admin/role settings),**
   * "delete community" (community structure and top page/group is deleted but the other groups/pages/stores/events remain with their respective admins)
   * **community admin can make settings on how new members can join:** 
@@ -99,6 +87,21 @@
 
 * form to make a report
 * choose if report concerns community (will go then to a community admin) (e.g. didn't come to a pick-up) (just if user is part of one or more communities) or concerns/will go to yunity report administration team (e.g. posted child porn)
+
+  * ranking of community members with highest amount of reports 
+        * by clicking on a community member -> go to report page of member (see below)
+      * list of reports (reports marked as "new" first, then reports marked as "in process", then reports marked as "done"). Several columns: "report to", "report from", "report category", first words of "description", "date/time", "district/city/region"
+        * by clicking on a community member -> go to report page of member (see below)
+      
+* **report page of community member:**
+        * wall: all reports, text posts (notes from responsible admins), messages/mails that were sent to reported members by responsible admins and yellow/red cards that were given to reported person are shown as posts in chronological order with the possibility to comment
+        * Wall posting box: text, question, duudle, picture, yellow card (suspension for a certain amount of time), red card (expulsion from community and banned from requesting to enter this community)
+          * button to contact the reported person (private message from group)
+          * button to request next level admins to help solving a report (higher group/page in community or yunity report admin team if highest group/page in community)
+ 
+    * **choose where the reports go (centralized to community admins or decentralized to admins of the sub-groups/stores),**
+
+
 ## Items
 * set free, set free with return, currently patron
 
@@ -170,7 +173,8 @@
   * Right: accept and invite members
   * Right: moderate (delete comments and posts)
   * Right: delete members
-  * Right: manage reports
+###   * Right: manage reports (including report message channel)
+###   * Right: Messages (write and receive)
   * Right: rename group, change description, change picture, change category of group, keywords, define a region for the group (world (default), country, state, city, region, district or street)
 * already predefined: role "admin" with all rights except for deleting group
 
