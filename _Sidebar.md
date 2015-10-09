@@ -1,4 +1,4 @@
-## Definitions
+## Contents
 
 [[What is this?|what]]
 
