@@ -22,14 +22,32 @@
 * a community has a consistency because of a logo/image on the top right of the cover foto in every group/page/store/event
 * **a community top-level group consists of all members of all sub-groups, a group with sub-groups has always all the members of the sub-groups in it**
 
+
+
 * **the community admin can give admin rights to members of the community or take admin rights**
 * **community admins can remove admins/members of all groups/pages/stores/events of the community**
-* **community admin can make settings on how new members can join:** 
-  * members can join without confirmation or anything
-* community admins can make rules/settings for the whole community:
-  * every community admin can choose the level of trust which is needed to be part of the community
-  * every community admin can choose the visibility of trust elements which are shown to everyone in the community
-  * every community admin can activate the **_report module_** and choose where the reports go (centralized to community admins or decentralized to admins of the sub-groups/stores)
+* **community admins have a button "manage community" on the top level page/group of their community. It leads to a site where they can edit**
+  * **"general settings" (name, logo, address, category, keywords, public/),** 
+  * **edit the "community structure" (folder view),** 
+  * "merging" - a section for merging with other groups/pages/communities, 
+  * **"manage reports"**
+    * **see and deal with reports,**
+      * ranking of community members with highest amount of reports 
+        * 
+      * list of reports (reports marked as "new" first, then reports marked as "in process", then reports marked as "done"). Several columns: "report to", "report from", "report category", first words of "description", "date/time", "district/city/region"
+        * 
+        * 
+        * request next level admins to help solving a report (higher group/page in community or yunity report admin team if highest group/page in community)
+ 
+    * **choose where the reports go (centralized to community admins or decentralized to admins of the sub-groups/stores),**
+    * ****
+  * **"manage members" (admin/role settings),**
+  * "delete community" (community structure and top page/group is deleted but the other groups/pages/stores/events remain with their respective admins)
+  * **community admin can make settings on how new members can join:** 
+    * members can join without confirmation or anything
+  * community admins can make rules/settings for the whole community:
+    * every community admin can choose the level of trust which is needed to be part of the community
+    * every community admin can choose the visibility of trust elements which are shown to everyone in the community
 
 * **a community top-level page can show:**
   * **number of groups within the community**
@@ -67,8 +85,12 @@
 ## Report 
 * **report can be made:**
   * **with link in trust module on user profile**
+    * 
   * on group/page/event there is a button "..." on the cover photo, there link "report".
-    * popup with form: dropdown menu with Options for type of report: It's harassing me or a friend, Sexually violent or child pornographic content, Spam or a scam, Violence or harmful behavior, Hate speech or discrimination, others (more options to come). Date field for when the incident happened (optional). Text field for description of what happened (min. 50 characters, max. 1000 characters)  . 
+    * popup with form: dropdown menu with Options for type of report: It's harassing me or a friend, Sexually violent or child pornographic content, Spam or a scam, Violence or harmful behavior, Hate speech or discrimination, others (more options to come). 
+    * Date field for when the incident happened (optional). 
+    * Text field with text above: "description of what happened and what the accusation is" (min. 50 characters, max. 1000 characters). 
+    * After sending there appears a message "Thank you for committing this report. It will be redirected to the responsible persons, which may contact you for further questions." 
     * if its a group/page/event of a community, the report is shown to admins of group/page of next higher level. If its the top level group/page or a group/page/event not connected to a community, the report goes to a yunity report administration team
 
 * form to make a report
