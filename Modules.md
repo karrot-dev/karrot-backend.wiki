@@ -97,10 +97,10 @@
     * by clicking on a community member -> go to report page of member (see below)
       
 * **report page of community member:** 
+  * wall filter bar (over wall): show all, reports, texts, messages (sent and received), yellow/red cards
+  * write new message to reported person, reporting person, other (enter name) -> popup for writing message, give yellow card (suspension for a certain amount of time), give red card (expulsion from community and banned from requesting to enter this community)
+  * Wall posting box: text, question, duudle, picture
   * wall: all reports, text posts (notes from responsible admins), messages that were sent to reported members by responsible admins and yellow/red cards that were given to reported person are shown as posts in chronological order with the possibility to comment
-    * wall filter bar (over wall): show all, reports, texts, messages (sent and received), yellow/red cards
-    * write new message to reported person, reporting person, other (enter name) -> popup for writing message, give yellow card (suspension for a certain amount of time), give red card (expulsion from community and banned from requesting to enter this community)
-    * Wall posting box: text, question, duudle, picture
     * how a report looks like in the wall: 
       * name and profile picture of person that wrote report
       * date/time, category of report, store (if so)
@@ -108,8 +108,10 @@
       * status (new, in process, done)
       * button to contact the reported person (private message from group)
       * button to request next level admins to help solving a report (higher group/page in community or yunity report admin team if highest group/page in community)
- 
-    * **choose where the reports go (centralized to community admins or decentralized to admins of the sub-groups/stores),**
+  * right column: overview/timeline for all reports and yellow/red cards (one line per report with date and reporting person). klick on report -> jump to report in wall
+
+
+* **choose where the reports go (centralized to community admins or decentralized to admins of the sub-groups/stores),**
 
 
 ## Items
