@@ -64,6 +64,15 @@
 ## Share
 * later 
 
+## Report 
+* **report can be made:**
+  * **with link in trust module on user profile**
+  * on group/page/event there is a button "..." on the cover photo, there link "report".
+    * popup with form: dropdown menu with Options for type of report: It's harassing me or a friend, Sexually violent or child pornographic content, Spam or a scam, Violence or harmful behavior, Hate speech or discrimination, others (more options to come). Date field for when the incident happened (optional). Text field for description of what happened (min. 50 characters, max. 1000 characters)  . 
+    * if its a group/page/event of a community, the report is shown to admins of group/page of next higher level. If its the top level group/page or a group/page/event not connected to a community, the report goes to a yunity report administration team
+
+* form to make a report
+* choose if report concerns community (will go then to a community admin) (e.g. didn't come to a pick-up) (just if user is part of one or more communities) or concerns/will go to yunity report administration team (e.g. posted child porn)
 ## Items
 * set free, set free with return, currently patron
 
@@ -100,7 +109,8 @@
     * met in person [icon]: users can confirm that they met this person and its the person of the profile page
   * connections [icon]: number of connections
   * recent activities: github-like calendar statistics with the activities of the last year
-  * reports [icon]: just visible for community admins
+  * reports [icon]: just visible for community admins, 
+    * report link visible for everyone where other users an write reports for the user (more details on report module: see header "report module")
 
 * below the cover picture of the profile there is a menu bar with dynamic order according to activity and content:
   * news (this is the startpage, is always first)
