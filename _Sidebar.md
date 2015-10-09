@@ -1,6 +1,6 @@
 ## Definitions
 
-[[What are these?|what]]
+[[What is this?|what]]
 
 * [[Glossary of terms|Glossary]]
 
