@@ -31,7 +31,7 @@ Can belong to a [[Community]] (?).
 Related Thing            | Relation type | Optional? | Notes
 -------------------------|---------------|-----------|-----------------------------------------------------------
 [[Community]]            | belongs to    | optional  | Would have logo of community on the page for it
-Message Board / messages | has/owns      |           | I guess this is a `Wall`?
+[[Wall]]                 | has/owns one  |           |
 
 # Visibility
 
