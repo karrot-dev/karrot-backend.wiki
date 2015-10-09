@@ -8,3 +8,5 @@ It can be part of multiple things:
 - [[Page]]
 - User Profile?
 - ... and more
+
+It relates to the [[Crowdsourcing]] module.
