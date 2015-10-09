@@ -8,6 +8,7 @@ Main types:
 
 * [[Group]]
 * [[Community]]
+* [[Page]]
 
 Other things (maybe part of other types):
 
