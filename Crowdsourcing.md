@@ -1,6 +1,4 @@
-This collects together requests for sharing (needs/wants).
-
-It can be part of multiple things:
+This collects together requests for sharing (needs/wants) within a certain context:
 
 - [[Group]]
 - [[Page]]
