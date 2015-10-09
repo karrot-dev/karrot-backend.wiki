@@ -2,6 +2,7 @@ This collects together requests for sharing (needs/wants) within a certain conte
 
 - [[Group]]
 - [[Page]]
-- User Profile?
+- [[Profile]]
+- [[Event]]
 
 The corresponding other part is [[Sharing]].
