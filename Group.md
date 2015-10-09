@@ -84,6 +84,8 @@ connect peoples posts   |
 
 In the future some rules around group merging will allow two groups to merge.
 
+Probably, it would work that there is a major group and a minor group. The minor group merges into the major group. The `master admin` of the major group remains `master admin` of the merged group. The `master admin` of the minor group becomes an `admin` of the merged group.
+
 # DB Model
 
 How it is stored in the db...
@@ -92,9 +94,6 @@ How it is stored in the db...
 
 - what does this mean: "admins of group can start crowdsourcing (need) or share module (give) and define if visible only for members or everyone"
   (and seems like crowdsoucing/share thing has it's own visiblity settings seperate to the group?)
-- merge seems to allow >1 `master admin`, hence these two points seem to conflict:
-  * have only one master admin
-  * master admin can request merge with another group. Master admin from the other group can accept and that and the two master admins have 
 - what differentiates these types of content to be posted? is this the same for all walls?
-  * members can post a text, picture, duudle or question 
+  * members can post a text, picture, dudle or question 
 
