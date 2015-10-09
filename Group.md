@@ -94,6 +94,3 @@ How it is stored in the db...
 
 - what does this mean: "admins of group can start crowdsourcing (need) or share module (give) and define if visible only for members or everyone"
   (and seems like crowdsoucing/share thing has it's own visiblity settings seperate to the group?)
-- what differentiates these types of content to be posted? is this the same for all walls?
-  * members can post a text, picture, dudle or question 
-
