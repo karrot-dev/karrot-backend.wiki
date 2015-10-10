@@ -106,7 +106,9 @@ admin rights for wall posts:
   * poll (questions where people can give answers or vote on subjects) 
   * systemic consensation (with popup to create it)
   * activities from the crowdsourcing module (with popup to create it)
-  * activities from the share module
+  * crowdsourcing project
+  * activities from the share module (with popup to create it)
+  * share project
   * report module:
     * reports
     * yellow/red card
@@ -114,15 +116,43 @@ admin rights for wall posts:
 
 
 ## Crowdsourcing
-* activities from the crowdsourcing module
+* activities from the crowdsourcing module on wall of page/event/profile/group
     * when a request is made and when somebody offered help and got accepted (for both these activities the post goes to top of the wall)
     * post when a crowdsourcing bar was started or completed
     * request for valuables: skills, items, resources
 
+# possibility to start a crowdsourcing project from the existing requests: 
+* on bottom of crowdsourcing box: "start project"
+  * name project, description text
+  * foto
+  * keywords
+  * invite project managers that have full access 
+  * possibility to choose from the existing crowdsourcing requests which ones are part of the project
+  * possibility to create new crowdsourcing requests for the project
+  * possibility to choose start and end date
+  * filter who can contribute to the project (public, yunity users, my communities, to connected users, to 2nd level connections, to 3rd level connections, specify certain minimum requirements of trust elements)
+* after creation, a crowdsourcing bar is shown below the cover photo that shows percentage of completed items/skills
+* possibility to share the project as a post
+
 
 ## Share
-* later 
-bar
+* activities from the share module on wall of page/event/profile/group
+    * when an offer is made and when somebody requested it and got accepted (for both these activities the post goes to top of the wall)
+    * post when a share bar was started or completed
+    * offers for valuables: skills, items, resources
+
+# possibility to start a share project from the existing requests: 
+* on bottom of share box: "start project"
+  * name project, description text
+  * foto
+  * keywords
+  * invite project managers that have full access 
+  * possibility to choose from the existing share requests which ones are part of the project
+  * possibility to create new share requests for the project
+  * possibility to choose start and end date
+  * filter who can request something from the project (public, yunity users, my communities, to connected users, to 2nd level connections, to 3rd level connections, specify certain minimum requirements of trust elements)
+* after creation, a share bar is shown below the cover photo that shows percentage of completed items/skills
+* possibility to share the project as a post
 
 ## Report Module
 * **report can be made:**
