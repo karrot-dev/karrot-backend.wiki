@@ -121,7 +121,7 @@ admin rights for wall posts:
     * post when a crowdsourcing project was started or completed
     * request for valuables: skills, items, resources
 
-# possibility to start a crowdsourcing project from the existing requests: 
+### possibility to start a crowdsourcing project from the existing requests: 
 * on bottom of crowdsourcing box: "start project"
   * name project, description text
   * foto
@@ -141,7 +141,7 @@ admin rights for wall posts:
     * post when a share project was started or completed
     * offers for valuables: skills, items, resources
 
-# possibility to start a share project from the existing requests: 
+### possibility to start a share project from the existing requests: 
 * on bottom of share box: "start project"
   * name project, description text
   * foto
@@ -200,9 +200,11 @@ admin rights for wall posts:
 * set free, set free with return, currently patron
 
 ## Store
-
+* A store is whatever kind of business (farm, restaurant, shop etc.) who is registered by a yunity user
+* The ideal is that a store created on yunity is as well sharing their resources they can not sell anymore to yunity users, but in foodsharing we had about 1 store which is running a cooperation for 5 stores registered without an established cooperation yet. 
 * store managers can request to join an existing community
 * store managers can receive requests to join an existing community, can make setting to not receive these requests
+*
 
 ### User
 * **everyone can create a user profile (with name, email and password)**
