@@ -68,7 +68,6 @@
 * every wall has a wall posting box (at least for the admin with the rights for it)
 * the wall shows different posts according to Page, Profile, Group or Event etc.
 * every member of the Page, Profile, Group or Event can comment on the posts
-* posts in chronological order, but possibility to pin posts
 * wall owner can make settings:
   * everyone can post
   * everyone can post, but have to be accepted by owner/admin
@@ -77,17 +76,26 @@
   * just wall owner can post, no comments 
 admin rights for wall posts:
   * delete a comment or post
+  * block person from group/page/profile/events/
 
+### how a wall looks like:
+* posting box: where I can post texts, photos, dudle etc.
+* pinned post if there is one
+* posts in chronological order
 
-# Content of Post:
+### Content of Post:
 * Who posted
 * time of post or comment
 * content of post (e.g. text, duudle, event etc.) 
 * pre-bottom line of every post: ❤ heart | 💬 comment | ▻ share 
 * bottom line: number of hearts, shares
 * under that the comments
+* small triangle on top right corner with menu:
+  * report post
+  * I dont want to see post from that person anymore
+  * save post
 
-* there different types of post:
+* different types of post:
   * plain text
     * external websites/videos/fotos links
     * links to yunity groups, communities, event, pages, store, item (or via share button on yunity groups, communities, event, store, pages, item)
@@ -104,10 +112,6 @@ admin rights for wall posts:
     * yellow/red card
     * messages 
 
-
- 
-to do raphael and martin: types of posts that can be shown, how they are shown
-* posting box: where I can post texts, photos, dudle etc.
 
 ## Crowdsourcing
 * activities from the crowdsourcing module
