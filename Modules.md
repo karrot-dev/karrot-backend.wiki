@@ -203,8 +203,23 @@ admin rights for wall posts:
 * A store is whatever kind of business (farm, restaurant, shop etc.) who is registered by a yunity user
 * The ideal is that a store created on yunity is as well sharing their resources they can not sell anymore to yunity users, but in foodsharing we had about 1 store which is running a cooperation for 5 stores registered without an established cooperation yet. 
 * store managers can request to join an existing community
-* store managers can receive requests to join an existing community, can make setting to not receive these requests
+* store managers can receive requests to join an existing community, able to change setting to not receive these requests
 *
+
+* Status of store:
+  * No contact yet
+  * In negotiation
+  * Cooperating
+  * Is cooperating with somebody else
+  * Does not want to cooperate right now
+
+* Visibility of store:
+  * public, yunity users, within a community, to connected users, to 2nd level connections, to 3rd level connections, restricted (only people who are invited can see the store)
+
+* Public naming:
+ * Stores manager explicitly allowed to name the store in the public and media
+ *
+
 
 ### User
 * **everyone can create a user profile (with name, email and password)**
