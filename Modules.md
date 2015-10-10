@@ -64,14 +64,61 @@
 
 
 ## Wall:
-* to do raphael and martin: types of posts that can be shown, how they are shown
-* posting box: where I can post texts, photos, dudle etc
+* is one of the core elements of Pages, Profiles, Groups and Events
+* every wall has a wall posting box (at least for the admin with the rights for it)
+* the wall shows different posts according to Page, Profile, Group or Event etc.
+* every member of the Page, Profile, Group or Event can comment on the posts
+* posts in chronological order, but possibility to pin posts
+* wall owner can make settings:
+  * everyone can post
+  * everyone can post, but have to be accepted by owner/admin
+  * certain people can post (e.g. just connected people, 2nd grade connected people)
+  * just wall owner can post, others can comment
+  * just wall owner can post, no comments 
+admin rights for wall posts:
+  * delete a comment or post
+
+
+# Content of Post:
+* Who posted
+* time of post or comment
+* content of post (e.g. text, duudle, event etc.) 
+* pre-bottom line of every post: ❤ heart | 💬 comment | ▻ share 
+* bottom line: number of hearts, shares
+* under that the comments
+
+* there different types of post:
+  * plain text
+    * external websites/videos/fotos links
+    * links to yunity groups, communities, event, pages, store, item (or via share button on yunity groups, communities, event, store, pages, item)
+  * upload fotos
+  * duudle (like http://doodle.com/) (with popup to create it)
+  * event (with popup to create it)
+  * milestone (with popup to create it)
+  * poll (questions where people can give answers or vote on subjects) 
+  * systemic consensation (with popup to create it)
+  * activities from the crowdsourcing module (with popup to create it)
+  * activities from the share module
+  * report module:
+    * reports
+    * yellow/red card
+    * messages 
+
+
+ 
+to do raphael and martin: types of posts that can be shown, how they are shown
+* posting box: where I can post texts, photos, dudle etc.
 
 ## Crowdsourcing
-* later
+* activities from the crowdsourcing module
+    * when a request is made and when somebody offered help and got accepted (for both these activities the post goes to top of the wall)
+    * post when a crowdsourcing bar was started or completed
+    * request for valuables: skills, items, resources
+
 
 ## Share
 * later 
+bar
 
 ## Report Module
 * **report can be made:**
