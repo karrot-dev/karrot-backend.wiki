@@ -118,7 +118,7 @@ admin rights for wall posts:
 ## Crowdsourcing
 * activities from the crowdsourcing module on wall of page/event/profile/group
     * when a request is made and when somebody offered help and got accepted (for both these activities the post goes to top of the wall)
-    * post when a crowdsourcing bar was started or completed
+    * post when a crowdsourcing project was started or completed
     * request for valuables: skills, items, resources
 
 # possibility to start a crowdsourcing project from the existing requests: 
@@ -138,7 +138,7 @@ admin rights for wall posts:
 ## Share
 * activities from the share module on wall of page/event/profile/group
     * when an offer is made and when somebody requested it and got accepted (for both these activities the post goes to top of the wall)
-    * post when a share bar was started or completed
+    * post when a share project was started or completed
     * offers for valuables: skills, items, resources
 
 # possibility to start a share project from the existing requests: 
@@ -153,6 +153,7 @@ admin rights for wall posts:
   * filter who can request something from the project (public, yunity users, my communities, to connected users, to 2nd level connections, to 3rd level connections, specify certain minimum requirements of trust elements)
 * after creation, a share bar is shown below the cover photo that shows percentage of completed items/skills
 * possibility to share the project as a post
+
 
 ## Report Module
 * **report can be made:**
