@@ -2,11 +2,9 @@ A group is...
 
 # Examples
 
-This would show a list of types of things that might be a group.
-
-* example
-* example 2
-* example 3
+* vegan Berlin
+* refugee help Brooklyn
+* Madrid BMX Fans
 
 # Top level features/modules
 
@@ -98,3 +96,5 @@ How it is stored in the db...
 
 - what does this mean: "admins of group can start crowdsourcing (need) or share module (give) and define if visible only for members or everyone"
   (and seems like crowdsoucing/share thing has it's own visiblity settings seperate to the group?)
+
+- yeahhh so I can have a big group of people all concerned into vegan life style and I want somebody who takes care of the website, but only if the user hast 90% of reliability rate for example - this means, that even so I see the request for "Webmaster" I can not click on the "you?" button in the crowdsourcing module and if I hoover over it, the info will be: "Sorry, You dont meet the requirement [naming the requirement which is not fullfiled] for offering ..[the skill/thing/ressource].. is not available for you.
