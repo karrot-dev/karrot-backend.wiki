@@ -6,14 +6,6 @@ The purpose is to allow people to share food that would otherwise go to waste. T
 
 There are a few different levels of user, depending on their involvement with this process:
 
-Name                      | Description
---------------------------|--------------------------------------------------------------------
-
-
-
-
-**store chain manager**   | managing interaction with the main entity for a chain of stores (e.g. Bio Company), not regional
-
 ## Types of users
 
 ### foodsharer
@@ -51,6 +43,10 @@ Responsible for:
   * some also do social media aspects
 
 They probably have too much to do right now.
+
+### store chain manager
+
+Managing interaction with the parent entity for a chain of stores (e.g. Bio Company). This is because the staff in each store in the chain cannot decide on policy themselves.
 
 ## Types of things
 
