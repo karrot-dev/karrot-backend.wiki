@@ -1,8 +1,20 @@
 This document explains a summary of the current functionality of [foodsharing.de](https://foodsharing.de).
 
 The purpose is to allow people to share food that would otherwise go to waste. There are 2 sources of food:
-- excess food from participating stores (a `Store`), e.g. Bio Company
+- excess food from participating stores (a **store**), e.g. Bio Company
 - extra food that people have themselves, e.g. a bag of flour they won't use
+
+foodsharing.de provides the structure for people to organise all of the tasks involved in this process:
+* getting new stores onto the platform
+* arranging good times to pick up food
+* picking up food from stores
+* mentoring new people on how to do food pickups from stores
+* handling complaints / abuse / conflicts
+* communicating with press / PR / social media
+
+Perhaps it's helpful to think about the tasks into two types:
+* those things that are directly about sharing food
+* the administration layer needed to co-ordinate these people
 
 There are a few different levels of user, depending on their involvement with this process:
 
@@ -64,8 +76,6 @@ A group is a collection of people and a communications channel for those people.
 
 They are all private, to get access a user can request access (?).
 
-They can be geographically based, but do not have to be.
-
 There are two types of users:
 
 Name         | Notes
@@ -73,7 +83,9 @@ Name         | Notes
 member       | 
 admin        |
 
-Groups are quite simple and people get no special permissions by being in a group.
+Groups are quite simple and people get no special permissions on the site by being in a group.
+
+They can be geographically based, but do not have to be. They come in a big heirarchy, the top part has country-level groups for Germany, Austria, and Switzerland, above this is a kind of _super admin_ level (but it would be good to make this level go away and instead split up by [[Community]]).
 
 ### Freedge / fairshare point
 
