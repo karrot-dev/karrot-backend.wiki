@@ -16,9 +16,9 @@ Perhaps it's helpful to think about the tasks into two types:
 * those things that are directly about sharing food
 * the administration layer needed to co-ordinate these people
 
-There are a few different levels of user, depending on their involvement with this process:
-
 ## Types of users
+
+There are a few different levels of user, depending on their involvement with this process:
 
 ### foodsharer
 
