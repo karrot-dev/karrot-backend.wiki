@@ -156,9 +156,19 @@ admin rights for wall posts:
 
 
 ## Report Module
+* "we want to encourage you to speak to the persons you had a problem with. If that's not possible you can write a feedback with your concerns to that person. The report should be the very the last option."
+* community top-level admins can choose where the reports go (centralized to community admins or decentralized to admins of the sub-groups/stores)
 * **report can be made:**
-  * **with link in trust module on user profile**
-    * 
+  * **with link "report" on bottom of trust module on user profile**
+    * popup with form: dropdown menu with Options for type of report: He/she is harassing me or a friend, Spam or a scam, Violence or harmful behavior, Hate speech or discrimination, others (more options to come from foodsharing #################################). 
+    * Date field for when the incident happened (optional). 
+	* store where incident happened (show all stores where both reporting and reported persons are in team) (optional)
+	* community to which the incident is related to (automatically filled if there is a store selected, if not all communities that both reported and reporting person are in can be selected)  (if reported person is in no community, the field remains empty, if reported and reporting person don't have communities in common, the field remains empty)
+    * Text field with text above: "description of what happened and what the accusation is" (min. 50 characters, max. 1000 characters). 
+    * attach pictures (optional)
+    * After sending there appears a message "Thank you for committing this report. It will be redirected to the responsible persons, which may contact you for further questions." 
+	* Report is shown to community admins of the community the reported person is in. If reported person is the community admin of a sub-group and would manage that report, the report goes to the next higher community admin (so he/she doesn't manage his/her own report). If he/she is the top-level community admin, the report goes to the yunity report administration team. If he/she is not in a community, the report goes to the yunity report administration team
+	
   * on group/page/event there is a button "..." on the cover photo, there link "report".
     * popup with form: dropdown menu with Options for type of report: It's harassing me or a friend, Sexually violent or child pornographic content, Spam or a scam, Violence or harmful behavior, Hate speech or discrimination, others (more options to come). 
     * Date field for when the incident happened (optional). 
@@ -166,9 +176,6 @@ admin rights for wall posts:
     * attach pictures (optional)
     * After sending there appears a message "Thank you for committing this report. It will be redirected to the responsible persons, which may contact you for further questions." 
     * if its a group/page/event of a community, the report is shown to admins of group/page of next higher level. If its the top level group/page or a group/page/event not connected to a community, the report goes to a yunity report administration team
-
-* form to make a report
-* choose if report concerns community (will go then to a community admin) (e.g. didn't come to a pick-up) (just if user is part of one or more communities) or concerns/will go to yunity report administration team (e.g. posted child porn)
 
 * Manage Report Page (visible in Page/Group)
   * Overview: "new reports (amount)", "reports in process (amount)", "done (amount)"
@@ -192,8 +199,6 @@ admin rights for wall posts:
       * button to request next level admins to help solving a report (higher group/page in community or yunity report admin team if highest group/page in community)
   * right column: overview/timeline for all reports and yellow/red cards (one line per report with date and reporting person). klick on report -> jump to report in wall
 
-
-* **choose where the reports go (centralized to community admins or decentralized to admins of the sub-groups/stores),**
 
 
 ## Items
@@ -320,11 +325,31 @@ admin rights for wall posts:
 * useable for events (people register to do XY) and betriebe (people fetch at time XY)
 
 ### Events
-* has a location, date, attendants
-* Timetable: People do xy at time x
-* Can be published for specific circles/groups of people/... (central functionality)
-* is not directly bound to a circle
-* future: link to place sharing, organize stuff, etc.
+* everyone can create an event as a user, or in the name of a group, a page, a community if he/she has the admin rights to do so
+* create event:
+* has a 
+  * name and description
+  * location (offline or online like the address of a mumble server)
+  * date (start date, optional end date)
+  * profile picture and cover photo 
+  * logo of page/group/community if it is made by this page/group/community 
+* attendants
+  * settings
+    * limited or unlimited number of attendants
+	* open for everyone that can see event or choose from requested attendancy
+	* open for everyone that can see event or invite only (possibility to invite users from my connections, groups, communities, pages)
+* Visibility of events:
+  * public, yunity users, within a community, to connected users, to 2nd level connections, to 3rd level connections, restricted (only people who are invited can see the event)
+* Wall settings: 
+  * everyone can post to wall, attendants can post to wall, just admins 
+
+* how it looks like:
+* users can attend, maybe, don't come
+* Wall
+  * wall posting box 
+  * posts
+* future: crowdsourcing and share module (see above)
+
 
 ### Items
 * can be a food basket, a book, a whatever
