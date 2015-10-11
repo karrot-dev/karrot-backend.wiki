@@ -108,12 +108,12 @@ If something changes that you might be interested in you will get a notification
 
 At the moment this is handled by a central team, and this is one of the main motivations for creating the concept of a [[Community]].
 
-# What is missing from this summary?
+## What is missing from this summary?
 
 * events?
 * ...?
 
-# What to keep/add/drop when moving to yunity MVP?
+## What to keep/add/drop when moving to yunity MVP?
 
 keep:
 * hierarchy of groups
