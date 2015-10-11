@@ -1,1 +1,1 @@
-Wiki has been migrated to the meta repo https://github.com/yunity/yunity/wiki
+Wiki has been migrated to https://github.com/yunity/yunity/wiki
